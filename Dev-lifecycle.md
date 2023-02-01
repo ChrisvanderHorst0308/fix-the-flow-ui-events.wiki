@@ -36,8 +36,8 @@ Het bouwen was naar mijn mening leuk. Het was interessant om te zien wat voor mo
 Mijn interacties hebben vrijwel allemaal dezelfde bouw:
 
 ### Javascript
-
-`// ========================
+```
+// ========================
 // user knop Animation 
 // ========================
 let fliphAnimation = document.querySelector('#user')
@@ -47,11 +47,13 @@ fliphAnimation.addEventListener('animationend', flipAnimationHandler)
 
 function flipAnimationHandler () {
   fliphAnimation.classList.toggle('flip')
-}`
+}
+```
+In javascript selecteer je het gewilde component. Vervolgens kies je aan de hand van bijvoorbeeld een event listener wanneer er gereageerd wordt bij een interactie en welke funcite er dan in gang wordt gezet. In dit voorbeeld heb ik in de functie geschreven welk animatie er wordt afgespeeld in CSS. Hierbij heb ik gebruik gemaakt van `.classList.toggle('flip')`. Hier bij wordt de flip animatie in CSS aangeroepen.
 
 ### CSS
 
-`
+```
 .flip {
   animation-name: flip;
   animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
@@ -94,12 +96,14 @@ function flipAnimationHandler () {
   100% {
     transform: scale(1, 1) translateY(0) rotate(360deg);
   }
-}`
-
+}
+```
+Dit is de code voor de animatie "flip" in dit stukje CSS bepaal ik de eigenschrappen. Ook heb ik gebruik gemaakt van "key frames". Dit is als het waren de tijdlijn van de functie met de bijbehorende eigenschrappen.
 
 Ook heb ik aan de hand van CSS elke interactie een andere kleur gegeven. Deze selectoren heb ik gekoppeld aan de bij behorende knoppen in html. Door ze de juiste class te geven.
 
-`/* hover */
+```
+/* hover */
 .hover {
   background-color: rgb(255, 0, 0);
   color: white;
@@ -115,4 +119,5 @@ Ook heb ik aan de hand van CSS elke interactie een andere kleur gegeven. Deze se
 .dbclick {
   background-color: darkblue;
   color: white;
-}`
+}
+```
