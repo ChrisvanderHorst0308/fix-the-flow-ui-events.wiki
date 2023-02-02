@@ -30,11 +30,8 @@
 ```
 
 
-
-https://user-images.githubusercontent.com/112861116/216383760-aadc3449-53e9-4db0-a592-29b76f6faa02.mov
-
-
-
-
 Hierbij draait het elemenent 360 graden als je er overheen hovert met je muis.
+
+
+## click.
 
